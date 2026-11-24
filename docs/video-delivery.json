@@ -1,7 +1,7 @@
-{
+﻿{
   "pt": {
-    "url": "https://github.com/inematds/astrabasico/releases/download/v1.1.0/astra-basico-pt.mp4",
-    "srt": "https://github.com/inematds/astrabasico/releases/download/v1.1.0/astra-basico-pt.srt",
+    "url": "https://github.com/linnoff88-dev/astrabasico/releases/download/v1.1.0/astra-basico-pt.mp4",
+    "srt": "https://github.com/linnoff88-dev/astrabasico/releases/download/v1.1.0/astra-basico-pt.srt",
     "duration": 1042.101016,
     "chapters": [
       {
@@ -95,8 +95,8 @@
     ]
   },
   "es": {
-    "url": "https://github.com/inematds/astrabasico/releases/download/v1.1.0/astra-basico-es.mp4",
-    "srt": "https://github.com/inematds/astrabasico/releases/download/v1.1.0/astra-basico-es.srt",
+    "url": "https://github.com/linnoff88-dev/astrabasico/releases/download/v1.1.0/astra-basico-es.mp4",
+    "srt": "https://github.com/linnoff88-dev/astrabasico/releases/download/v1.1.0/astra-basico-es.srt",
     "duration": 997.421333,
     "chapters": [
       {
@@ -190,8 +190,8 @@
     ]
   },
   "en": {
-    "url": "https://github.com/inematds/astrabasico/releases/download/v1.1.0/astra-basico-en.mp4",
-    "srt": "https://github.com/inematds/astrabasico/releases/download/v1.1.0/astra-basico-en.srt",
+    "url": "https://github.com/linnoff88-dev/astrabasico/releases/download/v1.1.0/astra-basico-en.mp4",
+    "srt": "https://github.com/linnoff88-dev/astrabasico/releases/download/v1.1.0/astra-basico-en.srt",
     "duration": 991.981016,
     "chapters": [
       {

@@ -1,4 +1,4 @@
-"""Publish all three verified final lessons. Refuses incomplete production."""
+﻿"""Publish all three verified final lessons. Refuses incomplete production."""
 from pathlib import Path
 import json,subprocess,urllib.request,time
 ROOT=Path('/home/nmaldaner/projetos/output/astrabasico');REPO=Path(__file__).resolve().parents[1]
@@ -10,22 +10,22 @@ def publish():
   assert Path(r['file']).stat().st_size==r['bytes'] and r['duration']>600
   assert len(r['chapters'])==22
   assert (ROOT/f'verification/decode-full-{lang}.log').read_text()==''
- tag='v1.1.0';repo='inematds/astrabasico'
- notes=ROOT/'final/RELEASE.md';notes.write_text('Aula completa em português, espanhol e inglês: 22 tópicos ilustrados, avatar e voz do Nei, legendas SRT e kit prático.\n\n'+ '\n'.join(f"- {lang.upper()}: {int(r['duration']//60)}min{int(r['duration']%60):02d}s" for lang,r in receipts.items())+'\n\nGuia: https://inematds.github.io/astrabasico/guia/\n')
+ tag='v1.1.0';repo='linnoff88-dev/astrabasico'
+ notes=ROOT/'final/RELEASE.md';notes.write_text('Aula completa em portuguÃªs, espanhol e inglÃªs: 22 tÃ³picos ilustrados, avatar e voz do Nei, legendas SRT e kit prÃ¡tico.\n\n'+ '\n'.join(f"- {lang.upper()}: {int(r['duration']//60)}min{int(r['duration']%60):02d}s" for lang,r in receipts.items())+'\n\nGuia: https://linnoff88-dev.github.io/
  existing=subprocess.run(['gh','release','view',tag,'--repo',repo],cwd=REPO,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
- if existing.returncode:run(['gh','release','create',tag,'--repo',repo,'--draft','--title','Astra Básico — aulas completas PT, ES e EN','--notes-file',str(notes)])
+ if existing.returncode:run(['gh','release','create',tag,'--repo',repo,'--draft','--title','Astra BÃ¡sico â€” aulas completas PT, ES e EN','--notes-file',str(notes)])
  assets=[]
  for lang in receipts:assets.extend([str(ROOT/f'final/astra-basico-{lang}.mp4'),str(ROOT/f'final/astra-basico-{lang}.srt')])
  run(['gh','release','upload',tag,'--repo',repo,'--clobber',*assets])
  delivery={lang:{'url':f'https://github.com/{repo}/releases/download/{tag}/astra-basico-{lang}.mp4','srt':f'https://github.com/{repo}/releases/download/{tag}/astra-basico-{lang}.srt','duration':r['duration'],'chapters':r['chapters']} for lang,r in receipts.items()}
  (REPO/'docs/video-delivery.json').write_text(json.dumps(delivery,ensure_ascii=False,indent=2)+'\n')
  run(['python3','scripts/build_guide.py'])
- readme=REPO/'README.md';text=readme.read_text();begin=text.index('**Estado dos vídeos:**');end=text.index('\n\n',begin)
- text=text[:begin]+'**Estado dos vídeos:** aulas completas em português, espanhol e inglês, com 22 tópicos ilustrados, avatar e voz do Nei e legendas. Assista no guia ou baixe os MP4 e SRT na [release v1.1.0](https://github.com/inematds/astrabasico/releases/tag/v1.1.0).'+text[end:];text=text.replace('Versão 1.0.0.','Versão 1.1.0.');readme.write_text(text)
+ readme=REPO/'README.md';text=readme.read_text();begin=text.index('**Estado dos vÃ­deos:**');end=text.index('\n\n',begin)
+ text=text[:begin]+'**Estado dos vÃ­deos:** aulas completas em portuguÃªs, espanhol e inglÃªs, com 22 tÃ³picos ilustrados, avatar e voz do Nei e legendas. Assista no guia ou baixe os MP4 e SRT na [release v1.1.0](https://github.com/linnoff88-dev/astrabasico/releases/tag/v1.1.0).'+text[end:];text=text.replace('VersÃ£o 1.0.0.','VersÃ£o 1.1.0.');readme.write_text(text)
  for lang,item in delivery.items():
   path=REPO/'guia'/('' if lang=='pt' else lang)/'index.html';page=path.read_text()
   assert item['url'] in page and item['srt'] in page and page.count('<details>')==22
- run(['git','config','user.name','inematds']);run(['git','config','user.email','inematds@gmail.com'])
+ run(['git','config','user.name','linnoff88-dev']);run(['git','config','user.email','linnoff88-dev@gmail.com'])
  run(['git','add','README.md','docs/video-delivery.json','guia/index.html','guia/es/index.html','guia/en/index.html','kit-economia-tokens.zip'])
  changed=subprocess.run(['git','diff','--cached','--quiet'],cwd=REPO).returncode
  if changed:run(['git','commit','-m','feat: publish narrated illustrated lessons in three languages'])
@@ -39,7 +39,7 @@ def publish():
    valid=True
    for lang,item in delivery.items():
     suffix='' if lang=='pt' else lang+'/'
-    with urllib.request.urlopen('https://inematds.github.io/astrabasico/guia/'+suffix,timeout=20) as response:page=response.read().decode()
+    with urllib.request.urlopen('https://linnoff88-dev.github.io/ as response:page=response.read().decode()
     valid=valid and item['url'] in page
    if valid:break
   except Exception:pass

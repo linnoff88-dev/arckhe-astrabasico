@@ -1,4 +1,4 @@
-# INEMA
+# ARCKHÉ
 
 Identify whether we are using ChatGPT, Codex or the API. Use only usage indicators that are actually available. Separate observed data, estimates and unavailable information. Do not invent balances or reset times. Identify two likely sources of waste and one change at a time. Do not change settings without authorization.
 
