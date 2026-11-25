@@ -1,6 +1,6 @@
-# Astra BÃ¡sico
+# Astra Básico
 
-Material educativo e kit para usuÃ¡rios de ChatGPT, Codex e API. A pessoa deve compreender contexto e consumo, experimentar prompts e calcular cenÃ¡rios explÃ­citos. PortuguÃªs, espanhol e inglÃªs. NÃ£o promete franquia ilimitada ou economia garantida. PrÃ©via visual sem narraÃ§Ã£o disponÃ­vel; avatar e voz finais dependem do HeyGen.
+Material educativo e kit para usuários de ChatGPT, Codex e API. A pessoa deve compreender contexto e consumo, experimentar prompts e calcular cenários explícitos. Português, espanhol e inglês. Nêo promete franquia ilimitada ou economia garantida. Prévia visual sem narraçêo disponível; avatar e voz finais dependem do HeyGen.
 
 ## Guia web
-Modo Read com calculadora Operate. Identidade fixada pelo padrÃ£o projetos-landing-guia: Ã¢mbar, fundo escuro com tema claro opcional, Sora/Inter/JetBrains Mono, links ARCKHÉ AI e PRO. NÃ£o redesenhar essa identidade. NavegaÃ§Ã£o e leitura devem funcionar em celular. Cada tÃ³pico abre a explicaÃ§Ã£o completa; o kit pode ser baixado sem conta.
+Modo Read com calculadora Operate. Identidade fixada pelo padrêo projetos-landing-guia: âmbar, fundo escuro com tema claro opcional, Sora/Inter/JetBrains Mono, links ARCKH� AI e PRO. Nêo redesenhar essa identidade. Navegaçêo e leitura devem funcionar em celular. Cada tópico abre a explicaçêo completa; o kit pode ser baixado sem conta.

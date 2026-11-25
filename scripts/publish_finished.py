@@ -1,4 +1,4 @@
-﻿"""Publish all three verified final lessons. Refuses incomplete production."""
+ï»¿"""Publish all three verified final lessons. Refuses incomplete production."""
 from pathlib import Path
 import json,subprocess,urllib.request,time
 ROOT=Path('/home/nmaldaner/projetos/output/astrabasico');REPO=Path(__file__).resolve().parents[1]
@@ -11,17 +11,17 @@ def publish():
   assert len(r['chapters'])==22
   assert (ROOT/f'verification/decode-full-{lang}.log').read_text()==''
  tag='v1.1.0';repo='linnoff88-dev/astrabasico'
- notes=ROOT/'final/RELEASE.md';notes.write_text('Aula completa em portuguÃªs, espanhol e inglÃªs: 22 tÃ³picos ilustrados, avatar e voz do Nei, legendas SRT e kit prÃ¡tico.\n\n'+ '\n'.join(f"- {lang.upper()}: {int(r['duration']//60)}min{int(r['duration']%60):02d}s" for lang,r in receipts.items())+'\n\nGuia: https://linnoff88-dev.github.io/
+ notes=ROOT/'final/RELEASE.md';notes.write_text('Aula completa em portuguêÂªs, espanhol e inglêÂªs: 22 têÂ³picos ilustrados, avatar e voz do Nei, legendas SRT e kit prêÂ¡tico.\n\n'+ '\n'.join(f"- {lang.upper()}: {int(r['duration']//60)}min{int(r['duration']%60):02d}s" for lang,r in receipts.items())+'\n\nGuia: https://linnoff88-dev.github.io/
  existing=subprocess.run(['gh','release','view',tag,'--repo',repo],cwd=REPO,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
- if existing.returncode:run(['gh','release','create',tag,'--repo',repo,'--draft','--title','Astra BÃ¡sico â€” aulas completas PT, ES e EN','--notes-file',str(notes)])
+ if existing.returncode:run(['gh','release','create',tag,'--repo',repo,'--draft','--title','Astra BêÂ¡sico ê¢â¬â aulas completas PT, ES e EN','--notes-file',str(notes)])
  assets=[]
  for lang in receipts:assets.extend([str(ROOT/f'final/astra-basico-{lang}.mp4'),str(ROOT/f'final/astra-basico-{lang}.srt')])
  run(['gh','release','upload',tag,'--repo',repo,'--clobber',*assets])
  delivery={lang:{'url':f'https://github.com/{repo}/releases/download/{tag}/astra-basico-{lang}.mp4','srt':f'https://github.com/{repo}/releases/download/{tag}/astra-basico-{lang}.srt','duration':r['duration'],'chapters':r['chapters']} for lang,r in receipts.items()}
  (REPO/'docs/video-delivery.json').write_text(json.dumps(delivery,ensure_ascii=False,indent=2)+'\n')
  run(['python3','scripts/build_guide.py'])
- readme=REPO/'README.md';text=readme.read_text();begin=text.index('**Estado dos vÃ­deos:**');end=text.index('\n\n',begin)
- text=text[:begin]+'**Estado dos vÃ­deos:** aulas completas em portuguÃªs, espanhol e inglÃªs, com 22 tÃ³picos ilustrados, avatar e voz do Nei e legendas. Assista no guia ou baixe os MP4 e SRT na [release v1.1.0](https://github.com/linnoff88-dev/astrabasico/releases/tag/v1.1.0).'+text[end:];text=text.replace('VersÃ£o 1.0.0.','VersÃ£o 1.1.0.');readme.write_text(text)
+ readme=REPO/'README.md';text=readme.read_text();begin=text.index('**Estado dos vêÂ­deos:**');end=text.index('\n\n',begin)
+ text=text[:begin]+'**Estado dos vêÂ­deos:** aulas completas em portuguêÂªs, espanhol e inglêÂªs, com 22 têÂ³picos ilustrados, avatar e voz do Nei e legendas. Assista no guia ou baixe os MP4 e SRT na [release v1.1.0](https://github.com/linnoff88-dev/astrabasico/releases/tag/v1.1.0).'+text[end:];text=text.replace('VersêÂ£o 1.0.0.','VersêÂ£o 1.1.0.');readme.write_text(text)
  for lang,item in delivery.items():
   path=REPO/'guia'/('' if lang=='pt' else lang)/'index.html';page=path.read_text()
   assert item['url'] in page and item['srt'] in page and page.count('<details>')==22

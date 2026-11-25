@@ -1,4 +1,4 @@
-﻿# Astra BÃ¡sico
+ï»¿# Astra BêÂ¡sico
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,11 +6,11 @@
 </div>
 
 
-[Guia prÃ¡tico em portuguÃªs, espanhol e inglÃªs](https://linnoff88-dev.github.io/
+[Guia prêÂ¡tico em portuguêÂªs, espanhol e inglêÂªs](https://linnoff88-dev.github.io/
 
-Roteiro completo em 22 cenas, prompts autorais, skill `economia-tokens` e calculadora local. Baseado no vÃ­deo indicado nas fontes, com correÃ§Ãµes e exemplos prÃ³prios.
+Roteiro completo em 22 cenas, prompts autorais, skill `economia-tokens` e calculadora local. Baseado no vêÂ­deo indicado nas fontes, com correêÂ§êÂµes e exemplos prêÂ³prios.
 
-**Estado dos vÃ­deos:** aulas completas em portuguÃªs, espanhol e inglÃªs, com 22 tÃ³picos ilustrados, avatar e voz do Nei e legendas. Assista no guia ou baixe os MP4 e SRT na [release v1.1.0](https://github.com/linnoff88-dev/astrabasico/releases/tag/v1.1.0).
+**Estado dos vêÂ­deos:** aulas completas em portuguêÂªs, espanhol e inglêÂªs, com 22 têÂ³picos ilustrados, avatar e voz do Nei e legendas. Assista no guia ou baixe os MP4 e SRT na [release v1.1.0](https://github.com/linnoff88-dev/astrabasico/releases/tag/v1.1.0).
 
 ## Uso
 
@@ -18,15 +18,15 @@ Roteiro completo em 22 cenas, prompts autorais, skill `economia-tokens` e calcul
 python3 kit/economia-tokens/scripts/estimar.py --input 100000 --cached 90000 --output 2000
 ```
 
-Resultado ilustrativo: US$ 0,29 com tarifas datadas de 20/09/2026. NÃ£o mede uma conta ou assinatura. Confira as fontes antes de usar tarifas.
+Resultado ilustrativo: US$ 0,29 com tarifas datadas de 20/09/2026. NêÂ£o mede uma conta ou assinatura. Confira as fontes antes de usar tarifas.
 
-Leia [o kit](kit/COMO-USAR.md), [as fontes e correÃ§Ãµes](docs/FONTES-E-CORRECOES.md) e os roteiros em `docs/`.
+Leia [o kit](kit/COMO-USAR.md), [as fontes e correêÂ§êÂµes](docs/FONTES-E-CORRECOES.md) e os roteiros em `docs/`.
 
-## ComposiÃ§Ã£o visual
+## ComposiêÂ§êÂ£o visual
 
-`video/index.html` Ã© a composiÃ§Ã£o HyperFrames com duraÃ§Ãµes provisÃ³rias. `video/previa-visual-pt.mp4` apresenta as 22 cenas em 132 segundos, sem Ã¡udio. Para regenerar o HTML portuguÃªs: `python3 scripts/build_video.py`. A guia Ã© gerada com `python3 scripts/build_guide.py`.
+`video/index.html` êÂ© a composiêÂ§êÂ£o HyperFrames com duraêÂ§êÂµes provisêÂ³rias. `video/previa-visual-pt.mp4` apresenta as 22 cenas em 132 segundos, sem êÂ¡udio. Para regenerar o HTML portuguêÂªs: `python3 scripts/build_video.py`. A guia êÂ© gerada com `python3 scripts/build_guide.py`.
 
-VersÃ£o 1.1.0.
+VersêÂ£o 1.1.0.
 
 ---
 

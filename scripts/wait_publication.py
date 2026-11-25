@@ -1,4 +1,4 @@
-﻿"""Wait for all verified assemblies, publish, then deliver the links to bot v3."""
+ï»¿"""Wait for all verified assemblies, publish, then deliver the links to bot v3."""
 import time,json,subprocess
 from pathlib import Path
 from publish_finished import publish,ROOT,REPO
@@ -12,6 +12,6 @@ for attempt in range(720):
    assert 'Check passed' in (ROOT/f'verification/check-final-{key}.log').read_text()
   publish()
   subprocess.run(['node','scripts/send_final_v3.mjs'],cwd=REPO,check=True)
-  (ROOT/'STATUS.md').write_text('# Astra BÃ¡sico â€” concluÃ­do\n\nTrÃªs vÃ­deos completos, MP4 e SRT, publicados na release v1.1.0. Guia atualizado por git e links enviados ao bot v3.\nhttps://linnoff88-dev.github.io/
+  (ROOT/'STATUS.md').write_text('# Astra BêÂ¡sico ê¢â¬â concluêÂ­do\n\nTrêÂªs vêÂ­deos completos, MP4 e SRT, publicados na release v1.1.0. Guia atualizado por git e links enviados ao bot v3.\nhttps://linnoff88-dev.github.io/
   break
  time.sleep(60)

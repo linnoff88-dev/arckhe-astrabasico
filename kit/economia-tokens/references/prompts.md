@@ -1,15 +1,15 @@
-# TrÃªs prompts autorais ARCKHÉ
+# Três prompts autorais ARCKH�
 
-Preparados para a aula astrabasico. NÃ£o sÃ£o cÃ³pias dos prompts citados pelo autor do vÃ­deo fonte.
+Preparados para a aula astrabasico. Nêo sêo cópias dos prompts citados pelo autor do vídeo fonte.
 
-## 1. DiagnÃ³stico
+## 1. Diagnóstico
 
-Identifique se estamos usando ChatGPT, Codex ou API. Use somente indicadores de consumo realmente disponÃ­veis nesta sessÃ£o. Separe dados observados, estimativas e informaÃ§Ãµes indisponÃ­veis. NÃ£o invente saldo, porcentagem de uso ou horÃ¡rio de renovaÃ§Ã£o. Aponte as duas maiores fontes provÃ¡veis de desperdÃ­cio nesta tarefa e proponha uma alteraÃ§Ã£o de cada vez, mantendo o critÃ©rio de qualidade. NÃ£o altere configuraÃ§Ãµes nem desative integraÃ§Ãµes sem autorizaÃ§Ã£o.
+Identifique se estamos usando ChatGPT, Codex ou API. Use somente indicadores de consumo realmente disponíveis nesta sessêo. Separe dados observados, estimativas e informações indisponíveis. Nêo invente saldo, porcentagem de uso ou horário de renovaçêo. Aponte as duas maiores fontes prováveis de desperdício nesta tarefa e proponha uma alteraçêo de cada vez, mantendo o critério de qualidade. Nêo altere configurações nem desative integrações sem autorizaçêo.
 
 ## 2. Executar com contexto controlado
 
-Objetivo: [resultado concreto]. Escopo inicial: [arquivos ou material necessÃ¡rio]. CritÃ©rio de conclusÃ£o: [teste ou evidÃªncia]. Leia as instruÃ§Ãµes aplicÃ¡veis. FaÃ§a buscas delimitadas e amplie somente quando necessÃ¡rio. Preserve logs grandes em arquivo e mostre erros e resumo Ãºtil. Escolha recursos proporcionais Ã  dificuldade e nÃ£o alegue trocar de modelo se o ambiente nÃ£o permitir. Use subagentes apenas se autorizados e se a tarefa justificar o custo de coordenaÃ§Ã£o. Execute e verifique o resultado; informe qualquer limitaÃ§Ã£o relevante.
+Objetivo: [resultado concreto]. Escopo inicial: [arquivos ou material necessário]. Critério de conclusêo: [teste ou evidência]. Leia as instruções aplicáveis. Faça buscas delimitadas e amplie somente quando necessário. Preserve logs grandes em arquivo e mostre erros e resumo útil. Escolha recursos proporcionais à dificuldade e nêo alegue trocar de modelo se o ambiente nêo permitir. Use subagentes apenas se autorizados e se a tarefa justificar o custo de coordenaçêo. Execute e verifique o resultado; informe qualquer limitaçêo relevante.
 
-## 3. Passagem para uma nova sessÃ£o
+## 3. Passagem para uma nova sessêo
 
-Prepare uma passagem concisa contendo objetivo, decisÃµes aprovadas, estado atual, caminhos dos arquivos relevantes, verificaÃ§Ãµes jÃ¡ feitas, pendÃªncias e prÃ³ximo passo. NÃ£o copie o histÃ³rico inteiro, segredos ou tentativas irrelevantes. Preserve restriÃ§Ãµes do usuÃ¡rio e diferencie concluÃ­do de planejado. NÃ£o apague nem compacte nada automaticamente.
+Prepare uma passagem concisa contendo objetivo, decisões aprovadas, estado atual, caminhos dos arquivos relevantes, verificações já feitas, pendências e próximo passo. Nêo copie o histórico inteiro, segredos ou tentativas irrelevantes. Preserve restrições do usuário e diferencie concluído de planejado. Nêo apague nem compacte nada automaticamente.

@@ -8,12 +8,12 @@ from pathlib import Path
 def estimate(total, cached, written, output, pricing):
     values=(total,cached,written,output)
     if any(x<0 for x in values):
-        raise ValueError('Contagens não podem ser negativas.')
+        raise ValueError('Contagens nêo podem ser negativas.')
     if cached+written>total:
-        raise ValueError('Cache lido + escrito não pode superar a entrada total.')
+        raise ValueError('Cache lido + escrito nêo pode superar a entrada total.')
     rates=pricing['per_million']; long=pricing['long_context']
     if any(Decimal(str(rates[k]))<0 for k in ('input','cached','cache_write','output')):
-        raise ValueError('Tarifas não podem ser negativas.')
+        raise ValueError('Tarifas nêo podem ser negativas.')
     is_long=total>long['above_input_tokens']
     im=Decimal(str(long['input_multiplier'])) if is_long else Decimal(1)
     om=Decimal(str(long['output_multiplier'])) if is_long else Decimal(1)
