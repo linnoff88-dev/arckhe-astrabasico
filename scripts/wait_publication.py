@@ -12,6 +12,6 @@ for attempt in range(720):
    assert 'Check passed' in (ROOT/f'verification/check-final-{key}.log').read_text()
   publish()
   subprocess.run(['node','scripts/send_final_v3.mjs'],cwd=REPO,check=True)
-  (ROOT/'STATUS.md').write_text('# Astra BêÂ¡sico ê¢â¬â concluêÂ­do\n\nTrêÂªs vêÂ­deos completos, MP4 e SRT, publicados na release v1.1.0. Guia atualizado por git e links enviados ao bot v3.\nhttps://linnoff88-dev.github.io/
+  (ROOT/'STATUS.md').write_text('# Astra BêÂ¡sico ê¢â¬â concluêÂ­do\n\nTrêÂªs vêÂ­deos completos, MP4 e SRT, publicados na release v1.1.0. Guia atualizado por git e links enviados ao bot v3.\nhttps://linnoff88-dev.github.io/arckhe-astrabasico/
   break
  time.sleep(60)
