@@ -1,8 +1,8 @@
-[![arckhe-astrabasico — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astrabasico/)
+[![arckhe-astrabasico — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-astrabasico/guia/index.html)
 
 # Astra Básico
 
-[Guia prático em português, espanhol e inglês](https://linnoff88-dev.github.io/arckhe-astrabasico/guia/)
+[Guia prático em português, espanhol e inglês](https://linnoff88-dev.github.io/arckhe-astrabasico/guia/index.html)
 
 Roteiro completo em 22 cenas, prompts autorais, skill `economia-tokens` e calculadora local. Baseado no vídeo indicado nas fontes, com correções e exemplos próprios.
 
