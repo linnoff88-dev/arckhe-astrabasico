@@ -10,7 +10,7 @@ NêÂ£o altera o modelo ou a cobranêÂ§a. NêÂ£o garante economia per
 
 ## Prompts sem instalar nada
 
-Abra `economia-tokens/references/prompts.md`. HêÂ¡ diagnêÂ³stico, execuêÂ§êÂ£o e passagem de sessêÂ£o. SêÂ£o prompts autorais ARCKHê, nêÂ£o os prompts originais do vêÂ­deo citado.
+Abra `economia-tokens/references/prompts.md`. HêÂ¡ diagnêÂ³stico, execuêÂ§êÂ£o e passagem de sessêÂ£o. SêÂ£o prompts autorais ARCKHÉ, nêÂ£o os prompts originais do vêÂ­deo citado.
 
 ## Calculadora local
 
