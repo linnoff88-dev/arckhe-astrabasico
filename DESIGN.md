@@ -92,54 +92,54 @@ components:
 
 **Creative North Star: "ARCKH� dark âmbar"**
 
-A identidade é a do padrêo projetos-landing-guia: ARCKH� dark âmbar com tema claro opcional, Sora, Inter e JetBrains Mono. O guia privilegia leitura (Read); a calculadora acrescenta uma operaçêo delimitada (Operate). A documentaçêo registra o código existente, sem propor outra identidade.
+A identidade é a do padrão projetos-landing-guia: ARCKH� dark âmbar com tema claro opcional, Sora, Inter e JetBrains Mono. O guia privilegia leitura (Read); a calculadora acrescenta uma operação delimitada (Operate). A documentação registra o código existente, sem propor outra identidade.
 
 **Key Characteristics:**
-- �,mbar para identidade e açêo; azul para ARCKH� AI e foco.
+- �,mbar para identidade e ação; azul para ARCKH� AI e foco.
 - Leitura por seções, tópicos expansíveis e código com quebra de linha.
 - Tema escuro inicial e claro persistido localmente.
 
 ## Colors
 
-O âmbar organiza a marca e a açêo sobre superfícies quase pretas; o tema claro usa papel cinza e superfícies brancas. Os valores normativos estêo no frontmatter, extraídos de `scripts/guide-style.css` e dos complementos em `scripts/build_guide.py`.
+O âmbar organiza a marca e a ação sobre superfícies quase pretas; o tema claro usa papel cinza e superfícies brancas. Os valores normativos estão no frontmatter, extraídos de `scripts/guide-style.css` e dos complementos em `scripts/build_guide.py`.
 
-`bg`, `bg2`, `card` e `line` definem fundo, superfície secundária, cartêo e divisória. `txt` é texto principal e `mut` é secundário. `amb` permanece como preenchimento de botões; `amb-text` acompanha `amb` no escuro e usa `light-amb-text` no claro para texto e links. `sky` identifica ARCKH� AI e o foco; `pro` identifica PRO. Os tokens prefixados com `light-` correspondem às substituições de `body.light`.
+`bg`, `bg2`, `card` e `line` definem fundo, superfície secundária, cartão e divisória. `txt` é texto principal e `mut` é secundário. `amb` permanece como preenchimento de botões; `amb-text` acompanha `amb` no escuro e usa `light-amb-text` no claro para texto e links. `sky` identifica ARCKH� AI e o foco; `pro` identifica PRO. Os tokens prefixados com `light-` correspondem às substituições de `body.light`.
 
 ## Typography
 
-Sora nos títulos, marca, rótulos e links de açêo; Inter no texto; JetBrains Mono nos prompts e comandos. O corpo usa 16px/1.65; título de hero e títulos de seçêo sêo fluidos conforme o frontmatter. A introduçêo do hero usa 1.18rem e 34ch; explicações dos tópicos têm largura máxima de 78ch. Resumos expansíveis usam Sora em 1.12rem. Rótulos `.chip` sêo pequenos, em caixa alta com espaçamento entre letras. O botêo de cálculo herda a fonte do corpo pela regra geral de `button`; links `.btn` conservam Sora.
+Sora nos títulos, marca, rótulos e links de ação; Inter no texto; JetBrains Mono nos prompts e comandos. O corpo usa 16px/1.65; título de hero e títulos de seção são fluidos conforme o frontmatter. A introdução do hero usa 1.18rem e 34ch; explicações dos tópicos têm largura máxima de 78ch. Resumos expansíveis usam Sora em 1.12rem. Rótulos `.chip` são pequenos, em caixa alta com espaçamento entre letras. O botão de cálculo herda a fonte do corpo pela regra geral de `button`; links `.btn` conservam Sora.
 
 ## Layout
 
-Contêiner de 1160px com margens automáticas e 22px laterais. Hero em duas colunas 1.1fr/.9fr, vêo de 40px e 74px verticais; abaixo de 780px vira uma coluna com 48px verticais. Seções usam 62px verticais e divisórias. Navegaçêo sticky com 60px e âncoras compensadas por `scroll-margin-top:70px`.
+Contêiner de 1160px com margens automáticas e 22px laterais. Hero em duas colunas 1.1fr/.9fr, vão de 40px e 74px verticais; abaixo de 780px vira uma coluna com 48px verticais. Seções usam 62px verticais e divisórias. Navegação sticky com 60px e âncoras compensadas por `scroll-margin-top:70px`.
 
-A calculadora usa quatro colunas, duas até 820px e uma até 540px. Links secundários da navegaçêo somem até 760px; até 620px a navegaçêo permite quebra e usa 16px laterais. Passos têm coluna numerada de 46px e texto flexível. Prompts e comandos quebram linhas longas para caber no celular.
+A calculadora usa quatro colunas, duas até 820px e uma até 540px. Links secundários da navegação somem até 760px; até 620px a navegação permite quebra e usa 16px laterais. Passos têm coluna numerada de 46px e texto flexível. Prompts e comandos quebram linhas longas para caber no celular.
 
 ## Elevation & Depth
 
-As superfícies se distinguem por tom e bordas de 1px. A imagem do hero tem sombra `0 30px 80px -30px #000`. O hero inclui brilho radial âmbar decorativo; o tema claro reduz sua opacidade. A navegaçêo escura usa transparência e `backdrop-filter:blur(12px)`; a clara usa o fundo do tema. Nêo há animaçêo contínua: apenas rolagem suave, desativada em `prefers-reduced-motion:reduce`.
+As superfícies se distinguem por tom e bordas de 1px. A imagem do hero tem sombra `0 30px 80px -30px #000`. O hero inclui brilho radial âmbar decorativo; o tema claro reduz sua opacidade. A navegação escura usa transparência e `backdrop-filter:blur(12px)`; a clara usa o fundo do tema. Não há animação contínua: apenas rolagem suave, desativada em `prefers-reduced-motion:reduce`.
 
 ## Shapes
 
-Cantos de 8px em inputs, 10px em botões e alternador de tema, 12px nos blocos de código e números de passos, 14px em cartões e vídeo, 16px na imagem do hero. Pills do rodapé têm raio de 999px. Os tópicos sêo linhas expansíveis com divisória inferior, sem cartões elevados individuais.
+Cantos de 8px em inputs, 10px em botões e alternador de tema, 12px nos blocos de código e números de passos, 14px em cartões e vídeo, 16px na imagem do hero. Pills do rodapé têm raio de 999px. Os tópicos são linhas expansíveis com divisória inferior, sem cartões elevados individuais.
 
 ## Components
 
-- **Navegaçêo:** marca Astra Básico, ARCKH� AI/PRO, links de seçêo e alternador de tema. Links de seçêo mudam de texto secundário para principal no hover. ARCKH� AI/PRO aumentam brilho no hover. O tema persiste em `localStorage` sob `astrabasico-theme`.
+- **Navegação:** marca Astra Básico, ARCKH� AI/PRO, links de seção e alternador de tema. Links de seção mudam de texto secundário para principal no hover. ARCKH� AI/PRO aumentam brilho no hover. O tema persiste em `localStorage` sob `astrabasico-theme`.
 - **Idiomas:** links Português, Español e English; o idioma atual usa `aria-current="page"` e sublinhado com deslocamento de 6px. Cada idioma contém 22 tópicos completos e roteiro correspondente.
-- **Ações:** açêo primária âmbar e download ghost com borda. Padding `.6em 1.05em`. Foco global: contorno de 3px em `sky`, afastado 4px. O alternador de tema muda a borda para âmbar no hover.
+- **Ações:** ação primária âmbar e download ghost com borda. Padding `.6em 1.05em`. Foco global: contorno de 3px em `sky`, afastado 4px. O alternador de tema muda a borda para âmbar no hover.
 - **Tópicos:** `details`/`summary` nativos, padding vertical de 22px, texto integral e nota final; abertura independente por tópico.
-- **Calculadora:** quatro inputs numéricos rotulados para entrada, cache, escrita e saída; botêo de cálculo e `output` com `aria-live="polite"`. Cálculo estático no navegador, sem API, com parcelas e mensagem de faixa; entradas inválidas substituem o resultado por mensagem textual. Nêo representa cobrança nem limite da assinatura.
+- **Calculadora:** quatro inputs numéricos rotulados para entrada, cache, escrita e saída; botão de cálculo e `output` com `aria-live="polite"`. Cálculo estático no navegador, sem API, com parcelas e mensagem de faixa; entradas inválidas substituem o resultado por mensagem textual. Não representa cobrança nem limite da assinatura.
 - **Prompts e kit:** prompts em blocos de código e passos numerados; ZIP baixável sem conta. Python é necessário apenas para executar a calculadora local do kit.
-- **Vídeo:** player nativo com controles, poster e `preload="metadata"`; largura total, altura máxima de 650px. O arquivo disponível é prévia silenciosa PT de 132 segundos e 22 cenas. Avatar e narraçêo finais PT/ES/EN continuam pendentes.
-- **Cartões:** a folha base contém `.card` para superfícies de apoio com borda e padding de 20px; nêo converte os tópicos da página atual em cartões.
+- **Vídeo:** player nativo com controles, poster e `preload="metadata"`; largura total, altura máxima de 650px. O arquivo disponível é prévia silenciosa PT de 132 segundos e 22 cenas. Avatar e narração finais PT/ES/EN continuam pendentes.
+- **Cartões:** a folha base contém `.card` para superfícies de apoio com borda e padding de 20px; não converte os tópicos da página atual em cartões.
 
 ## Do's and Don'ts
 
 - Do preservar a identidade ARCKH� e os links ARCKH� AI e PRO.
-- Do distinguir o âmbar de fundo de botêo do âmbar de texto no tema claro.
+- Do distinguir o âmbar de fundo de botão do âmbar de texto no tema claro.
 - Do manter rótulos, foco visível, conteúdo completo dos tópicos e erros da calculadora legíveis.
 - Do identificar a prévia como silenciosa em PT e os vídeos finais como pendentes.
 - Don't prometer economia garantida, franquia ilimitada ou consulta de cobrança real.
 - Don't descrever roteiros PT/ES/EN como vídeos finais disponíveis.
-- Don't esconder evidências, ressalvas ou a composiçêo do custo simulado.
+- Don't esconder evidências, ressalvas ou a composição do custo simulado.

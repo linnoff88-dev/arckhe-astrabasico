@@ -98,7 +98,7 @@
       "name": "Lesson disclosure",
       "kind": "custom",
       "description": "Lesson disclosure",
-      "html": "<details class=\"ds-topic\"><summary>01 · Controle de tokens</summary><p>Abra cada tópico para ler a explicaçêo completa.</p></details>",
+      "html": "<details class=\"ds-topic\"><summary>01 · Controle de tokens</summary><p>Abra cada tópico para ler a explicação completa.</p></details>",
       "css": ".ds-topic{border-bottom:1px solid var(--line,#26263a);padding:22px 0;color:var(--txt,#e8e6e0)}.ds-topic summary{cursor:pointer;font:1.12rem/1.65 Sora,sans-serif}.ds-topic p{max-width:78ch;font:16px/1.65 Inter,sans-serif}:focus-visible{outline:3px solid var(--sky,#697B93);outline-offset:4px}"
     },
     {
@@ -111,23 +111,23 @@
   ],
   "narrative": {
     "northStar": "ARCKH� dark âmbar",
-    "overview": "A identidade é a do padrêo projetos-landing-guia: ARCKH� dark âmbar com tema claro opcional, Sora, Inter e JetBrains Mono. O guia privilegia leitura (Read); a calculadora acrescenta uma operaçêo delimitada (Operate). A documentaçêo registra o código existente, sem propor outra identidade.",
+    "overview": "A identidade é a do padrão projetos-landing-guia: ARCKH� dark âmbar com tema claro opcional, Sora, Inter e JetBrains Mono. O guia privilegia leitura (Read); a calculadora acrescenta uma operação delimitada (Operate). A documentação registra o código existente, sem propor outra identidade.",
     "keyCharacteristics": [
-      "�,mbar para identidade e açêo; azul para ARCKH� AI e foco.",
+      "�,mbar para identidade e ação; azul para ARCKH� AI e foco.",
       "Leitura por seções, tópicos expansíveis e código com quebra de linha.",
       "Tema escuro inicial e claro persistido localmente."
     ],
     "rules": [],
     "dos": [
       "Do preservar a identidade ARCKH� e os links ARCKH� AI e PRO.",
-      "Do distinguir o âmbar de fundo de botêo do âmbar de texto no tema claro.",
+      "Do distinguir o âmbar de fundo de botão do âmbar de texto no tema claro.",
       "Do manter rótulos, foco visível, conteúdo completo dos tópicos e erros da calculadora legíveis.",
       "Do identificar a prévia como silenciosa em PT e os vídeos finais como pendentes."
     ],
     "donts": [
       "Don't prometer economia garantida, franquia ilimitada ou consulta de cobrança real.",
       "Don't descrever roteiros PT/ES/EN como vídeos finais disponíveis.",
-      "Don't esconder evidências, ressalvas ou a composiçêo do custo simulado."
+      "Don't esconder evidências, ressalvas ou a composição do custo simulado."
     ]
   }
 }
