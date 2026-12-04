@@ -1,16 +1,16 @@
-# Kit prêÂ¡tico ê¢â¬â Economia de tokens
+# Kit prático — Economia de tokens
 
-Instale a pasta `economia-tokens` em `~/.codex/skills/` (revise qualquer instalaêÂ§êÂ£o existente antes de substituir). Em uma nova sessêÂ£o do Codex, use:
+Instale a pasta `economia-tokens` em `~/.codex/skills/` (revise qualquer instalação existente antes de substituir). Em uma nova sessão do Codex, use:
 
 ```text
-$economia-tokens FaêÂ§a um diagnêÂ³stico desta tarefa e execute com contexto controlado: [objetivo].
+$economia-tokens Faça um diagnóstico desta tarefa e execute com contexto controlado: [objetivo].
 ```
 
-NêÂ£o altera o modelo ou a cobranêÂ§a. NêÂ£o garante economia percentual. O agente continua sujeito êÂ s permissêÂµes do ambiente.
+Não altera o modelo ou a cobrança. Não garante economia percentual. O agente continua sujeito às permissões do ambiente.
 
 ## Prompts sem instalar nada
 
-Abra `economia-tokens/references/prompts.md`. HêÂ¡ diagnêÂ³stico, execuêÂ§êÂ£o e passagem de sessêÂ£o. SêÂ£o prompts autorais ARCKHÉ, nêÂ£o os prompts originais do vêÂ­deo citado.
+Abra `economia-tokens/references/prompts.md`. Há diagnóstico, execução e passagem de sessão. São prompts autorais ARCKHÉ, não os prompts originais do vídeo citado.
 
 ## Calculadora local
 
@@ -20,10 +20,10 @@ Na pasta deste kit:
 python3 economia-tokens/scripts/estimar.py --input 100000 --cached 90000 --output 2000
 ```
 
-Resultado esperado: **US$ 0,29**, usando as tarifas datadas fornecidas. `--input` inclui os tokens em cache. A saêÂ­da deve incluir todos os tokens faturêÂ¡veis, inclusive raciocêÂ­nio quando aplicêÂ¡vel. Se nêÂ£o sabe quantos tokens atingiram cache, use zero para esse campo; nêÂ£o presuma acerto.
+Resultado esperado: **US$ 0,29**, usando as tarifas datadas fornecidas. `--input` inclui os tokens em cache. A saída deve incluir todos os tokens faturáveis, inclusive raciocínio quando aplicável. Se não sabe quantos tokens atingiram cache, use zero para esse campo; não presuma acerto.
 
-O JSON de preêÂ§os êÂ© editêÂ¡vel e registra data e fonte. Confira as tarifas oficiais antes de uma decisêÂ£o de gasto. Esta calculadora nêÂ£o mede sua sessêÂ£o, nêÂ£o lêÂª sua conta e nêÂ£o usa API.
+O JSON de preços é editável e registra data e fonte. Confira as tarifas oficiais antes de uma decisão de gasto. Esta calculadora não mede sua sessão, não lê sua conta e não usa API.
 
-## ExercêÂ­cio de comparaêÂ§êÂ£o
+## Exercício de comparação
 
-Escolha duas tarefas equivalentes, registre modelo/esforêÂ§o, consumo observado e critêÂ©rio de qualidade. Mude uma variêÂ¡vel. Compare tambêÂ©m retrabalho. Sem mediêÂ§êÂ£o comparêÂ¡vel, registre a economia como desconhecida.
+Escolha duas tarefas equivalentes, registre modelo/esforço, consumo observado e critério de qualidade. Mude uma variável. Compare também retrabalho. Sem medição comparável, registre a economia como desconhecida.
